@@ -1,0 +1,61 @@
+{
+  "format": "TalewyrdPackage",
+  "version": "1.0.0",
+  "kind": "cards",
+  "package": {
+    "title": "Giant Strength",
+    "description": "A single trick that makes an allied fighter stronger and tougher for a clash.",
+    "release": "1.0.0",
+    "author": "jschm42",
+    "copyright": "© 2026 jschm42",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "language": "en",
+    "age_rating": 6,
+    "content_warnings": [
+      "fantasy_violence"
+    ],
+    "origin_id": "9d11cbd3-4aa5-5e18-b1f2-000e1c8f91ee"
+  },
+  "cards": [
+    {
+      "origin_id": "0c07cb74-459d-43f7-bd75-39f45facfd89",
+      "definition": {
+        "id": "GIANT_STRENGTH",
+        "set_id": "OWN",
+        "name": "Giant Strength",
+        "kind": "TRICK",
+        "cost": 3,
+        "might": 0,
+        "endurance": 0,
+        "keywords": [],
+        "abilities": [
+          {
+            "trigger": "ON_PLAY",
+            "effect": "MIGHT_MOD",
+            "target": "ALLY_FIGHTER",
+            "amount": 4,
+            "pair": false
+          },
+          {
+            "trigger": "ON_PLAY",
+            "effect": "GRANT_KEYWORD",
+            "target": "ALLY_FIGHTER",
+            "amount": 1,
+            "keyword": "TOUGH:2",
+            "pair": false
+          }
+        ],
+        "rules_text": "When played: give an allied fighter +4 Might. When played: grant Tough 2 to an allied fighter.",
+        "flavor": "The old blood remembers when its bearers stacked mountains, and for a breath it remembers aloud.",
+        "rarity": "UNCOMMON",
+        "author": "jschm42",
+        "copyright": "© 2026 jschm42",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "version": "1.0",
+        "image_prompt": "A lone armored warrior standing on a shattered battlefield, arms and shoulders swelling with glowing amber storm-light as veins of rune-fire race across the skin, heaving a colossal fallen stone pillar overhead with both hands; cracked earth, scattering dust, drifting embers, low dramatic clouds and distant torchlit ruins behind, heroic low-angle composition, painterly fantasy illustration."
+      }
+    }
+  ]
+}

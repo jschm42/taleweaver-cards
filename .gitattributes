@@ -1,0 +1,8 @@
+# Always LF: card-library.json records the byte size of each package as downloaded.
+* text=auto
+*.json text eol=lf
+*.md text eol=lf
+*.webp binary
+*.png binary
+*.jpg binary
+*.jpeg binary

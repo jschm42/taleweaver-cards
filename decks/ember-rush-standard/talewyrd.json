@@ -1,0 +1,149 @@
+{
+  "format": "TalewyrdPackage",
+  "version": "1.0.0",
+  "kind": "deck",
+  "package": {
+    "title": "Ember Rush (Standard)",
+    "description": "Aggressive deck built around Swift attackers, Spark pressure, and direct damage.",
+    "release": "1.0.0",
+    "author": "jschm42",
+    "copyright": "© 2026 jschm42",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "language": "en",
+    "age_rating": 12,
+    "content_warnings": [
+      "fantasy_violence"
+    ],
+    "origin_id": "953c96b6-cb78-4752-b975-708ca8654418",
+    "cover": "assets/cover.webp"
+  },
+  "cards": [],
+  "deck": {
+    "variant": "standard",
+    "cards": [
+      {
+        "card_id": "CINDER_SPRITE",
+        "count": 2,
+        "base": true
+      },
+      {
+        "card_id": "ASH_SCOUT",
+        "count": 2,
+        "base": true
+      },
+      {
+        "card_id": "EMBER_HOUND",
+        "count": 2,
+        "base": true
+      },
+      {
+        "card_id": "GLASS_FENCER",
+        "count": 2,
+        "base": true
+      },
+      {
+        "card_id": "SOOT_FOX",
+        "count": 2,
+        "base": true
+      },
+      {
+        "card_id": "FORGE_STRIKER",
+        "count": 2,
+        "base": true
+      },
+      {
+        "card_id": "COAL_BERSERKER",
+        "count": 2,
+        "base": true
+      },
+      {
+        "card_id": "WYRD_CHAMPION",
+        "count": 1,
+        "base": true
+      },
+      {
+        "card_id": "SPARK_BOLT",
+        "count": 2,
+        "base": true
+      },
+      {
+        "card_id": "KINDLE_DROP",
+        "count": 2,
+        "base": true
+      },
+      {
+        "card_id": "WAR_CHANT",
+        "count": 2,
+        "base": true
+      },
+      {
+        "card_id": "WYRD_STRIKE",
+        "count": 2,
+        "base": true
+      },
+      {
+        "card_id": "FLARE_SWEEP",
+        "count": 2,
+        "base": true
+      },
+      {
+        "card_id": "SEAL_OF_ASH",
+        "count": 2,
+        "base": true
+      },
+      {
+        "card_id": "SEAL_OF_EMBERS",
+        "count": 2,
+        "base": true
+      },
+      {
+        "card_id": "LANTERN_IMP",
+        "count": 1,
+        "base": true
+      }
+    ],
+    "dice_bag": [
+      {
+        "id": "STD_D6_1",
+        "name": "Standard d6",
+        "sides": 6,
+        "faces": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "id": "STD_D6_2",
+        "name": "Standard d6",
+        "sides": 6,
+        "faces": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "id": "STD_D6_3",
+        "name": "Standard d6",
+        "sides": 6,
+        "faces": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "cover_source": "image"
+  }
+}

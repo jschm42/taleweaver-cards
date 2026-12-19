@@ -1,0 +1,190 @@
+{
+  "schema": 1,
+  "name": "TaleWeaver Cards",
+  "description": "The official decks and card packs for Talewyrd.",
+  "packages": [
+    {
+      "id": "953c96b6-cb78-4752-b975-708ca8654418",
+      "kind": "deck",
+      "slug": "ember-rush-standard",
+      "title": "Ember Rush (Standard)",
+      "teaser": "Aggressive deck built around Swift attackers, Spark pressure, and direct damage.",
+      "version": "1.0.0",
+      "author": "jschm42",
+      "language": "en",
+      "license": "CC BY 4.0",
+      "cover": "assets/cover.webp",
+      "format_version": "1.0.0",
+      "age_rating": 12,
+      "content_warnings": [
+        "fantasy_violence"
+      ],
+      "size_bytes": 483910,
+      "variant": "standard",
+      "cards": [
+        {
+          "name": "Cinder Sprite",
+          "kind": "FIGHTER",
+          "cost": 1,
+          "rarity": "COMMON",
+          "count": 2,
+          "base": true
+        },
+        {
+          "name": "Ash Scout",
+          "kind": "FIGHTER",
+          "cost": 1,
+          "rarity": "COMMON",
+          "count": 2,
+          "base": true
+        },
+        {
+          "name": "Ember Hound",
+          "kind": "FIGHTER",
+          "cost": 2,
+          "rarity": "COMMON",
+          "count": 2,
+          "base": true
+        },
+        {
+          "name": "Glass Fencer",
+          "kind": "FIGHTER",
+          "cost": 2,
+          "rarity": "COMMON",
+          "count": 2,
+          "base": true
+        },
+        {
+          "name": "Soot Fox",
+          "kind": "FIGHTER",
+          "cost": 3,
+          "rarity": "UNCOMMON",
+          "count": 2,
+          "base": true
+        },
+        {
+          "name": "Forge Striker",
+          "kind": "FIGHTER",
+          "cost": 3,
+          "rarity": "COMMON",
+          "count": 2,
+          "base": true
+        },
+        {
+          "name": "Coal Berserker",
+          "kind": "FIGHTER",
+          "cost": 4,
+          "rarity": "RARE",
+          "count": 2,
+          "base": true
+        },
+        {
+          "name": "Wyrd Champion",
+          "kind": "FIGHTER",
+          "cost": 5,
+          "rarity": "LEGENDARY",
+          "count": 1,
+          "base": true
+        },
+        {
+          "name": "Spark Bolt",
+          "kind": "TRICK",
+          "cost": 1,
+          "rarity": "COMMON",
+          "count": 2,
+          "base": true
+        },
+        {
+          "name": "Kindle Drop",
+          "kind": "TRICK",
+          "cost": 0,
+          "rarity": "COMMON",
+          "count": 2,
+          "base": true
+        },
+        {
+          "name": "War Chant",
+          "kind": "TRICK",
+          "cost": 2,
+          "rarity": "COMMON",
+          "count": 2,
+          "base": true
+        },
+        {
+          "name": "Wyrd Strike",
+          "kind": "TRICK",
+          "cost": 3,
+          "rarity": "UNCOMMON",
+          "count": 2,
+          "base": true
+        },
+        {
+          "name": "Flare Sweep",
+          "kind": "TRICK",
+          "cost": 3,
+          "rarity": "RARE",
+          "count": 2,
+          "base": true
+        },
+        {
+          "name": "Seal of Ash",
+          "kind": "SEAL",
+          "cost": 3,
+          "rarity": "UNCOMMON",
+          "count": 2,
+          "base": true
+        },
+        {
+          "name": "Seal of Embers",
+          "kind": "SEAL",
+          "cost": 2,
+          "rarity": "UNCOMMON",
+          "count": 2,
+          "base": true
+        },
+        {
+          "name": "Lantern Imp",
+          "kind": "FIGHTER",
+          "cost": 1,
+          "rarity": "COMMON",
+          "count": 1,
+          "base": true
+        }
+      ],
+      "files": [
+        "talewyrd.json",
+        "assets/cover.webp"
+      ]
+    },
+    {
+      "id": "9d11cbd3-4aa5-5e18-b1f2-000e1c8f91ee",
+      "kind": "cards",
+      "slug": "giant-strength",
+      "title": "Giant Strength",
+      "teaser": "A single trick that makes an allied fighter stronger and tougher for a clash.",
+      "version": "1.0.0",
+      "author": "jschm42",
+      "language": "en",
+      "license": "CC BY 4.0",
+      "format_version": "1.0.0",
+      "age_rating": 6,
+      "content_warnings": [
+        "fantasy_violence"
+      ],
+      "size_bytes": 2208,
+      "cards": [
+        {
+          "name": "Giant Strength",
+          "kind": "TRICK",
+          "cost": 3,
+          "rarity": "UNCOMMON",
+          "count": 1,
+          "origin_id": "0c07cb74-459d-43f7-bd75-39f45facfd89"
+        }
+      ],
+      "files": [
+        "talewyrd.json"
+      ]
+    }
+  ]
+}

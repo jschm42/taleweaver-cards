@@ -1,0 +1,5 @@
+# Packages are committed unpacked, see README.md.
+*.cardz
+*.deckz
+.DS_Store
+Thumbs.db
